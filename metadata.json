@@ -1,0 +1,7 @@
+{
+  "name": "LensLegend",
+  "description": "An AI-powered photo tourism guide. Snap a photo of a landmark, hear its history narrated in an AR-style experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
